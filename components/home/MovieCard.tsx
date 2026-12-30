@@ -56,7 +56,7 @@ export const MovieCard = memo(function MovieCard({ movie, onMovieClick }: MovieC
               sizes="(max-width: 640px) 50vw, (max-width: 768px) 33vw, (max-width: 1024px) 25vw, 20vw"
               loading="eager"
               unoptimized
-              referrerPolicy="no-referrer"
+              referrerPolicy="origin"
               onError={() => setImageError(true)}
             />
           ) : !fallbackError ? (
